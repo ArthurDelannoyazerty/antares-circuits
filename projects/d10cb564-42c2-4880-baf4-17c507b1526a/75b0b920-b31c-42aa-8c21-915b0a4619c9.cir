@@ -1,0 +1,529 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<metaGraph _id='0' appVersion='1.31.0' manualContainer='true'>
+  <graph>
+    <graphStorable _id='1'>
+      <model>
+        <graph _id='2' type='digital' calculatedDelay='4540'>
+          <elements>
+            <circuitInOut _id='3' id='1' name='A' type='input' bitWidth='12'/>
+            <circuitInOut _id='4' id='2' name='A RAM' type='output' bitWidth='8'/>
+            <circuitInOut _id='5' id='3' name='A ROM' type='output' bitWidth='8'/>
+            <circuitInOut _id='6' id='4' name='A PIO' type='output' bitWidth='2'/>
+            <circuitInOut _id='7' id='5' name='RD' type='input' bitWidth='1'/>
+            <concentrator _id='8' id='18' delay='0' bitWidth='2' representation='binary' branchCount='2'/>
+            <digitalNet _id='9' id='19' delay='0'>
+              <ports>
+                <netPortRef _id='10' verticeId='6' portId='1'/>
+                <netPortRef _id='11' verticeId='8' portId='1'/>
+              </ports>
+            </digitalNet>
+            <circuitInOut _id='12' id='20' name='CS RAM' type='output' bitWidth='1'/>
+            <circuitInOut _id='13' id='21' name='CS ROM' type='output' bitWidth='1'/>
+            <circuitInOut _id='14' id='22' name='CS PIO' type='output' bitWidth='1'/>
+            <notGate _id='15' id='24' delay='20'/>
+            <andGate _id='16' id='25' delay='20' inputCount='2'/>
+            <andGate _id='17' id='26' delay='20' inputCount='2'/>
+            <notGate _id='18' id='29' delay='20'/>
+            <digitalNet _id='19' id='31' delay='0'>
+              <ports>
+                <netPortRef _id='20' verticeId='17' portId='1'/>
+                <netPortRef _id='21' verticeId='18' portId='2'/>
+              </ports>
+            </digitalNet>
+            <andGate _id='22' id='33' delay='20' inputCount='2'/>
+            <digitalNet _id='23' id='34' delay='0'>
+              <ports>
+                <netPortRef _id='24' verticeId='22' portId='1'/>
+                <netPortRef _id='25' verticeId='15' portId='2'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='26' id='35' delay='0'>
+              <ports>
+                <netPortRef _id='27' verticeId='7' portId='1'/>
+                <netPortRef _id='28' verticeId='22' portId='2'/>
+              </ports>
+            </digitalNet>
+            <splitter _id='29' id='38' delay='0' bitWidth='12' representation='binary' branchCount='12'/>
+            <concentrator _id='30' id='40' delay='0' bitWidth='8' representation='binary' branchCount='8'/>
+            <delay _id='31' id='51' delay='4500' bitWidth='1'/>
+            <digitalNet _id='32' id='52' delay='0'>
+              <ports>
+                <netPortRef _id='33' verticeId='16' portId='3'/>
+                <netPortRef _id='34' verticeId='31' portId='1'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='35' id='53' delay='0'>
+              <ports>
+                <netPortRef _id='36' verticeId='31' portId='2'/>
+                <netPortRef _id='37' verticeId='14' portId='1'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='38' id='62' delay='0'>
+              <ports>
+                <netPortRef _id='39' verticeId='29' portId='12'/>
+                <netPortRef _id='40' verticeId='16' portId='1'/>
+                <netPortRef _id='41' verticeId='18' portId='1'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='42' id='63' delay='0'>
+              <ports>
+                <netPortRef _id='43' verticeId='15' portId='1'/>
+                <netPortRef _id='44' verticeId='17' portId='2'/>
+                <netPortRef _id='45' verticeId='16' portId='2'/>
+                <netPortRef _id='46' verticeId='47' portId='2'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='48' id='64' delay='0'>
+              <ports>
+                <netPortRef _id='49' verticeId='3' portId='1'/>
+                <netPortRef _id='50' verticeId='29' portId='1'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='51' id='66' delay='0'>
+              <ports>
+                <netPortRef _id='52' verticeId='12' portId='1'/>
+                <netPortRef _id='53' verticeId='54' portId='2'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='55' id='67' delay='0'>
+              <ports>
+                <netPortRef _id='56' verticeId='22' portId='3'/>
+                <netPortRef _id='57' verticeId='13' portId='1'/>
+              </ports>
+            </digitalNet>
+            <bufferGate _id='47' id='72' delay='20'/>
+            <digitalNet _id='58' id='73' delay='0'>
+              <ports>
+                <netPortRef _id='59' verticeId='29' portId='13'/>
+                <netPortRef _id='60' verticeId='47' portId='1'/>
+              </ports>
+            </digitalNet>
+            <bufferGate _id='54' id='74' delay='20'/>
+            <digitalNet _id='61' id='75' delay='0'>
+              <ports>
+                <netPortRef _id='62' verticeId='17' portId='3'/>
+                <netPortRef _id='63' verticeId='54' portId='1'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='64' id='76' delay='0'>
+              <ports>
+                <netPortRef _id='65' verticeId='4' portId='1'/>
+                <netPortRef _id='66' verticeId='5' portId='1'/>
+                <netPortRef _id='67' verticeId='30' portId='1'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='68' id='77' delay='0'>
+              <ports>
+                <netPortRef _id='69' verticeId='30' portId='2'/>
+                <netPortRef _id='70' verticeId='29' portId='2'/>
+                <netPortRef _id='71' verticeId='8' portId='2'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='72' id='78' delay='0'>
+              <ports>
+                <netPortRef _id='73' verticeId='30' portId='3'/>
+                <netPortRef _id='74' verticeId='29' portId='3'/>
+                <netPortRef _id='75' verticeId='8' portId='3'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='76' id='79' delay='0'>
+              <ports>
+                <netPortRef _id='77' verticeId='30' portId='4'/>
+                <netPortRef _id='78' verticeId='29' portId='4'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='79' id='80' delay='0'>
+              <ports>
+                <netPortRef _id='80' verticeId='30' portId='5'/>
+                <netPortRef _id='81' verticeId='29' portId='5'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='82' id='81' delay='0'>
+              <ports>
+                <netPortRef _id='83' verticeId='30' portId='6'/>
+                <netPortRef _id='84' verticeId='29' portId='6'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='85' id='82' delay='0'>
+              <ports>
+                <netPortRef _id='86' verticeId='30' portId='7'/>
+                <netPortRef _id='87' verticeId='29' portId='7'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='88' id='83' delay='0'>
+              <ports>
+                <netPortRef _id='89' verticeId='30' portId='8'/>
+                <netPortRef _id='90' verticeId='29' portId='8'/>
+              </ports>
+            </digitalNet>
+            <digitalNet _id='91' id='84' delay='0'>
+              <ports>
+                <netPortRef _id='92' verticeId='30' portId='9'/>
+                <netPortRef _id='93' verticeId='29' portId='9'/>
+              </ports>
+            </digitalNet>
+          </elements>
+        </graph>
+      </model>
+      <view>
+        <graphView _id='94'>
+          <netViews>
+            <netView _id='95' modelId='19' style='line'/>
+            <netView _id='96' modelId='23' style='line'/>
+            <netView _id='97' modelId='35' style='line'/>
+            <netView _id='98' modelId='32' style='line'/>
+            <netView _id='99' modelId='26' style='line'/>
+            <netView _id='100' modelId='9' style='line'/>
+            <netView _id='101' modelId='38' style='line'/>
+            <netView _id='102' modelId='42' style='line'/>
+            <netView _id='103' modelId='48' style='line'/>
+            <netView _id='104' modelId='51' style='line'/>
+            <netView _id='105' modelId='55' style='line'/>
+            <netView _id='106' modelId='58' style='line'/>
+            <netView _id='107' modelId='61' style='line'/>
+            <netView _id='108' modelId='64' style='line'/>
+            <netView _id='109' modelId='68' style='line'/>
+            <netView _id='110' modelId='72' style='line'/>
+            <netView _id='111' modelId='76' style='line'/>
+            <netView _id='112' modelId='79' style='line'/>
+            <netView _id='113' modelId='82' style='line'/>
+            <netView _id='114' modelId='85' style='line'/>
+            <netView _id='115' modelId='88' style='line'/>
+            <netView _id='116' modelId='91' style='line'/>
+          </netViews>
+          <components>
+            <circuitInOutView _id='117' id='1' filled='true' stroked='true' modelId='3' orientation='south' representation='hex'>
+              <location>
+                <point x='714.0' y='252.0'/>
+              </location>
+            </circuitInOutView>
+            <circuitInOutView _id='118' id='2' filled='true' stroked='true' modelId='4' orientation='south' representation='hex'>
+              <location>
+                <point x='623.0' y='595.0'/>
+              </location>
+            </circuitInOutView>
+            <circuitInOutView _id='119' id='3' filled='true' stroked='true' modelId='5' orientation='south' representation='hex'>
+              <location>
+                <point x='756.0' y='595.0'/>
+              </location>
+            </circuitInOutView>
+            <circuitInOutView _id='120' id='4' filled='true' stroked='true' modelId='6' orientation='south' representation='hex'>
+              <location>
+                <point x='476.0' y='595.0'/>
+              </location>
+            </circuitInOutView>
+            <circuitInOutView _id='121' id='5' filled='true' stroked='true' modelId='7' orientation='east' representation='binary'>
+              <location>
+                <point x='406.0' y='518.0'/>
+              </location>
+            </circuitInOutView>
+            <concentratorView _id='122' id='21' rot='270' filled='true' stroked='true' modelId='8' x='476.0' y='392.0' handedness='left'/>
+            <digitalEdgeView _id='123' id='28' filled='true' stroked='true' modelId='9' layout='ortho' orig='122' origPort='1' origPortOutput='true' dest='120' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='476.0,378.0 476.0,609.0'/>
+              </shape>
+            </digitalEdgeView>
+            <circuitInOutView _id='124' id='29' filled='true' stroked='true' modelId='12' orientation='south' representation='binary'>
+              <location>
+                <point x='994.0' y='595.0'/>
+              </location>
+            </circuitInOutView>
+            <circuitInOutView _id='125' id='30' filled='true' stroked='true' modelId='13' orientation='south' representation='binary'>
+              <location>
+                <point x='882.0' y='595.0'/>
+              </location>
+            </circuitInOutView>
+            <circuitInOutView _id='126' id='31' filled='true' stroked='true' modelId='14' orientation='south' representation='binary'>
+              <location>
+                <point x='1099.0' y='595.0'/>
+              </location>
+            </circuitInOutView>
+            <notGateView _id='127' id='33' rot='270' filled='true' stroked='true' modelId='15' x='896.0' y='525.0'/>
+            <andGateView _id='128' id='34' rot='270' filled='true' stroked='true' modelId='16' x='1099.0' y='525.0'/>
+            <andGateView _id='129' id='35' rot='270' filled='true' stroked='true' modelId='17' x='994.0' y='525.0'/>
+            <notGateView _id='130' id='38' rot='270' filled='true' stroked='true' modelId='18' x='1008.0' y='420.0'/>
+            <digitalEdgeView _id='131' id='46' filled='true' stroked='true' modelId='19' layout='ortho' orig='130' origPort='2' origPortOutput='true' dest='129' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='1008.0,414.0 1008.0,469.0'/>
+              </shape>
+            </digitalEdgeView>
+            <andGateView _id='132' id='54' rot='270' filled='true' stroked='true' modelId='22' x='882.0' y='595.0'/>
+            <digitalEdgeView _id='133' id='55' filled='true' stroked='true' modelId='23' layout='ortho' orig='127' origPort='2' origPortOutput='true' dest='132' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='896.0,519.0 896.0,539.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='134' id='56' filled='true' stroked='true' modelId='26' layout='ortho' orig='121' origPort='1' origPortOutput='true' dest='132' destPort='2' adjusted='false'>
+              <shape>
+                <polylineShape points='392.0,518.0 868.0,518.0 868.0,539.0'/>
+              </shape>
+            </digitalEdgeView>
+            <splitterView _id='135' id='65' rot='270' filled='true' stroked='true' modelId='29' x='714.0' y='259.0' handedness='right'/>
+            <concentratorView _id='136' id='67' rot='270' filled='true' stroked='true' modelId='30' x='686.0' y='399.0' handedness='right'/>
+            <delayView _id='137' id='93' rot='270' filled='true' stroked='true' modelId='31' x='1099.0' y='595.0'/>
+            <digitalEdgeView _id='138' id='94' filled='true' stroked='true' modelId='32' layout='ortho' orig='128' origPort='3' origPortOutput='true' dest='137' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='1099.0,511.0 1099.0,539.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='139' id='95' filled='true' stroked='true' modelId='35' layout='ortho' orig='137' origPort='2' origPortOutput='true' dest='126' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='1099.0,581.0 1099.0,609.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='140' id='113' filled='true' stroked='true' modelId='38' layout='ortho' orig='135' origPort='12' origPortOutput='true' dest='141' adjusted='true'>
+              <shape>
+                <polylineShape points='777.0,287.0 777.0,322.0 1008.0,322.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='142' id='114' filled='true' stroked='true' modelId='38' layout='ortho' orig='141' dest='130' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='1008.0,322.0 1008.0,364.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalNodeView _id='141' id='115' filled='true' stroked='true' modelId='38'>
+              <location>
+                <point x='1008.0' y='322.0'/>
+              </location>
+            </digitalNodeView>
+            <digitalEdgeView _id='143' id='116' filled='true' stroked='true' modelId='38' layout='ortho' orig='141' dest='128' destPort='1' adjusted='true'>
+              <shape>
+                <polylineShape points='1008.0,322.0 1113.0,322.0 1113.0,469.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='144' id='117' filled='true' stroked='true' modelId='42' layout='ortho' orig='145' origPort='2' origPortOutput='true' dest='146' adjusted='true'>
+              <shape>
+                <polylineShape points='791.0,406.0 791.0,441.0 896.0,441.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='147' id='118' filled='true' stroked='true' modelId='42' layout='ortho' orig='146' dest='148' adjusted='false'>
+              <shape>
+                <polylineShape points='896.0,441.0 980.0,441.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalNodeView _id='146' id='119' filled='true' stroked='true' modelId='42'>
+              <location>
+                <point x='896.0' y='441.0'/>
+              </location>
+            </digitalNodeView>
+            <digitalEdgeView _id='149' id='120' filled='true' stroked='true' modelId='42' layout='ortho' orig='146' dest='127' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='896.0,441.0 896.0,469.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='150' id='121' filled='true' stroked='true' modelId='42' layout='ortho' orig='148' dest='128' destPort='2' adjusted='false'>
+              <shape>
+                <polylineShape points='980.0,441.0 1085.0,441.0 1085.0,469.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalNodeView _id='148' id='122' filled='true' stroked='true' modelId='42'>
+              <location>
+                <point x='980.0' y='441.0'/>
+              </location>
+            </digitalNodeView>
+            <digitalEdgeView _id='151' id='123' filled='true' stroked='true' modelId='42' layout='ortho' orig='148' dest='129' destPort='2' adjusted='false'>
+              <shape>
+                <polylineShape points='980.0,441.0 980.0,469.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='152' id='124' filled='true' stroked='true' modelId='48' layout='ortho' orig='117' origPort='1' origPortOutput='true' dest='135' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='714.0,238.0 714.0,273.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='153' id='126' filled='true' stroked='true' modelId='51' layout='ortho' orig='154' origPort='2' origPortOutput='true' dest='124' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='994.0,581.0 994.0,609.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='155' id='127' filled='true' stroked='true' modelId='55' layout='ortho' orig='132' origPort='3' origPortOutput='true' dest='125' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='882.0,581.0 882.0,609.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='156' id='140' filled='true' stroked='true' modelId='64' layout='ortho' orig='119' origPort='1' dest='157' adjusted='true'>
+              <shape>
+                <polylineShape points='756.0,609.0 756.0,441.0 686.0,441.0'/>
+              </shape>
+            </digitalEdgeView>
+            <bufferGateView _id='145' id='141' rot='270' filled='true' stroked='true' modelId='47' x='791.0' y='420.0'/>
+            <digitalEdgeView _id='158' id='142' filled='true' stroked='true' modelId='58' layout='ortho' orig='135' origPort='13' origPortOutput='true' dest='145' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='791.0,287.0 791.0,364.0'/>
+              </shape>
+            </digitalEdgeView>
+            <bufferGateView _id='154' id='143' rot='270' filled='true' stroked='true' modelId='54' x='994.0' y='595.0'/>
+            <digitalEdgeView _id='159' id='144' filled='true' stroked='true' modelId='61' layout='ortho' orig='129' origPort='3' origPortOutput='true' dest='154' destPort='1' adjusted='false'>
+              <shape>
+                <polylineShape points='994.0,511.0 994.0,539.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='160' id='145' filled='true' stroked='true' modelId='68' layout='ortho' orig='136' origPort='2' dest='161' adjusted='false'>
+              <shape>
+                <polylineShape points='637.0,371.0 637.0,343.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='162' id='146' filled='true' stroked='true' modelId='72' layout='ortho' orig='136' origPort='3' dest='163' adjusted='false'>
+              <shape>
+                <polylineShape points='651.0,371.0 651.0,329.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='164' id='147' filled='true' stroked='true' modelId='76' layout='ortho' orig='136' origPort='4' dest='135' destPort='4' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='665.0,371.0 665.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='165' id='148' filled='true' stroked='true' modelId='79' layout='ortho' orig='136' origPort='5' dest='135' destPort='5' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='679.0,371.0 679.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='166' id='149' filled='true' stroked='true' modelId='82' layout='ortho' orig='136' origPort='6' dest='135' destPort='6' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='693.0,371.0 693.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='167' id='150' filled='true' stroked='true' modelId='85' layout='ortho' orig='136' origPort='7' dest='135' destPort='7' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='707.0,371.0 707.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='168' id='151' filled='true' stroked='true' modelId='88' layout='ortho' orig='136' origPort='8' dest='135' destPort='8' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='721.0,371.0 721.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='169' id='152' filled='true' stroked='true' modelId='91' layout='ortho' orig='136' origPort='9' dest='135' destPort='9' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='735.0,371.0 735.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalNodeView _id='157' id='153' filled='true' stroked='true' modelId='64'>
+              <location>
+                <point x='686.0' y='441.0'/>
+              </location>
+            </digitalNodeView>
+            <digitalEdgeView _id='170' id='154' filled='true' stroked='true' modelId='64' layout='ortho' orig='157' dest='118' destPort='1' adjusted='true'>
+              <shape>
+                <polylineShape points='686.0,441.0 623.0,441.0 623.0,609.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='171' id='155' filled='true' stroked='true' modelId='64' layout='ortho' orig='157' dest='136' destPort='1' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='686.0,441.0 686.0,385.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalNodeView _id='161' id='156' filled='true' stroked='true' modelId='68'>
+              <location>
+                <point x='637.0' y='343.0'/>
+              </location>
+            </digitalNodeView>
+            <digitalEdgeView _id='172' id='157' filled='true' stroked='true' modelId='68' layout='ortho' orig='161' dest='135' destPort='2' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='637.0,343.0 637.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='173' id='158' filled='true' stroked='true' modelId='68' layout='ortho' orig='161' dest='122' destPort='2' adjusted='false'>
+              <shape>
+                <polylineShape points='637.0,343.0 483.0,343.0 483.0,364.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalNodeView _id='163' id='159' filled='true' stroked='true' modelId='72'>
+              <location>
+                <point x='651.0' y='329.0'/>
+              </location>
+            </digitalNodeView>
+            <digitalEdgeView _id='174' id='160' filled='true' stroked='true' modelId='72' layout='ortho' orig='163' dest='135' destPort='3' destPortOutput='true' adjusted='false'>
+              <shape>
+                <polylineShape points='651.0,329.0 651.0,287.0'/>
+              </shape>
+            </digitalEdgeView>
+            <digitalEdgeView _id='175' id='161' filled='true' stroked='true' modelId='72' layout='ortho' orig='163' dest='122' destPort='3' adjusted='false'>
+              <shape>
+                <polylineShape points='651.0,329.0 469.0,329.0 469.0,364.0'/>
+              </shape>
+            </digitalEdgeView>
+          </components>
+        </graphView>
+      </view>
+    </graphStorable>
+  </graph>
+  <container>
+    <containerDrawing _id='176'>
+      <components>
+        <rectangle _id='177' id='1' style='figure' filled='true' stroked='true' x='147.0' y='140.0' w='189.0' h='56.0'/>
+        <originIndicator _id='178' id='13'>
+          <location>
+            <point x='245.0' y='126.0'/>
+          </location>
+        </originIndicator>
+        <digitalPortViewComp _id='179' id='3' style='figure' filled='true' stroked='true' showBitWidthAnnotation='true'>
+          <portView>
+            <digitalPortView _id='180' x='245.0' y='140.0' dir='north' textPos='internal' portId='181'/>
+          </portView>
+        </digitalPortViewComp>
+        <label _id='182' id='12' rot='0'>
+          <text>
+            <translation lang='de' text='Address Decoder'/>
+          </text>
+          <location>
+            <point x='245.0' y='168.0'/>
+          </location>
+        </label>
+        <digitalPortViewComp _id='183' id='5' style='figure' filled='true' stroked='true' showBitWidthAnnotation='true'>
+          <portView>
+            <digitalPortView _id='184' x='147.0' y='168.0' dir='west' textPos='internal' portId='185'/>
+          </portView>
+        </digitalPortViewComp>
+        <digitalPortViewComp _id='186' id='6' style='figure' filled='true' stroked='true' showBitWidthAnnotation='false'>
+          <portView>
+            <digitalPortView _id='187' x='203.0' y='196.0' dir='south' textPos='external' portId='188'/>
+          </portView>
+        </digitalPortViewComp>
+        <digitalPortViewComp _id='189' id='7' style='figure' filled='true' stroked='true' showBitWidthAnnotation='true'>
+          <portView>
+            <digitalPortView _id='190' x='175.0' y='196.0' dir='south' textPos='external' portId='191'/>
+          </portView>
+        </digitalPortViewComp>
+        <digitalPortViewComp _id='192' id='8' style='figure' filled='true' stroked='true' showBitWidthAnnotation='false'>
+          <portView>
+            <digitalPortView _id='193' x='259.0' y='196.0' dir='south' textPos='external' portId='194'/>
+          </portView>
+        </digitalPortViewComp>
+        <digitalPortViewComp _id='195' id='9' style='figure' filled='true' stroked='true' showBitWidthAnnotation='false'>
+          <portView>
+            <digitalPortView _id='196' x='231.0' y='196.0' dir='south' textPos='external' portId='197'/>
+          </portView>
+        </digitalPortViewComp>
+        <digitalPortViewComp _id='198' id='10' style='figure' filled='true' stroked='true' showBitWidthAnnotation='false'>
+          <portView>
+            <digitalPortView _id='199' x='315.0' y='196.0' dir='south' textPos='external' portId='200'/>
+          </portView>
+        </digitalPortViewComp>
+        <digitalPortViewComp _id='201' id='11' style='figure' filled='true' stroked='true' showBitWidthAnnotation='false'>
+          <portView>
+            <digitalPortView _id='202' x='287.0' y='196.0' dir='south' textPos='external' portId='203'/>
+          </portView>
+        </digitalPortViewComp>
+      </components>
+      <model>
+        <subGraphVertice _id='204' id='0' delay='0' uuid='75b0b920-b31c-42aa-8c21-915b0a4619c9'>
+          <name>
+            <translation lang='en' text='Address Decoder'/>
+            <translation lang='de' text='Adress-Dekodierer'/>
+          </name>
+          <ports>
+            <subCircuitPort _id='181' portId='1' name='A' logic='positive' bitWidth='12' trigger='level' type='input' representation='hex'/>
+            <subCircuitPort _id='185' portId='2' name='RD' logic='positive' bitWidth='1' trigger='level' type='input' representation='binary'/>
+            <subCircuitPort _id='188' portId='3' name='A RAM' logic='positive' bitWidth='8' trigger='level' type='output' representation='hex'/>
+            <subCircuitPort _id='191' portId='4' name='CS RAM' logic='positive' bitWidth='1' trigger='level' type='output' representation='binary'/>
+            <subCircuitPort _id='194' portId='5' name='A ROM' logic='positive' bitWidth='8' trigger='level' type='output' representation='hex'/>
+            <subCircuitPort _id='197' portId='6' name='CS ROM' logic='positive' bitWidth='1' trigger='level' type='output' representation='binary'/>
+            <subCircuitPort _id='200' portId='7' name='A PIO' logic='positive' bitWidth='2' trigger='level' type='output' representation='hex'/>
+            <subCircuitPort _id='203' portId='8' name='CS PIO' logic='positive' bitWidth='1' trigger='level' type='output' representation='binary'/>
+          </ports>
+        </subGraphVertice>
+      </model>
+    </containerDrawing>
+  </container>
+</metaGraph>

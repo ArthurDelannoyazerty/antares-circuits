@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<libraryDictionary _id='0'>
+  <entries>
+    <libraryDictionaryEntry _id='1' uuid='d10cb564-42c2-4880-baf4-17c507b1526a' author='5ecf330b-e395-4e17-88b0-0883834b384a' visibility='public'>
+      <name>
+        <translation lang='en' text='Microcomputer (Tanenbaum)'/>
+        <translation lang='de' text='Mikrocomputer (Tanenbaum)'/>
+      </name>
+      <desc>
+        <translation lang='en' text='A fully functional computer with micro-programmable CPU according to Tanenbaum'/>
+        <translation lang='de' text='Ein voll funktionsfähiger Mikrocomputer mit mikroprogrammierbarer CPU nach Tanenbaum'/>
+      </desc>
+    </libraryDictionaryEntry>
+  </entries>
+</libraryDictionary>
