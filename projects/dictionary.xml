@@ -11,5 +11,10 @@
         <translation lang='de' text='Ein voll funktionsfähiger Mikrocomputer mit mikroprogrammierbarer CPU nach Tanenbaum'/>
       </desc>
     </libraryDictionaryEntry>
+    <libraryDictionaryEntry _id='2' uuid='d2271ea3-71d3-4ca4-9432-d974a414914f' author='7e840175-f9c4-4886-a221-ef91e3493e27' visibility='private'>
+      <name>
+        <translation lang='en' text='testes'/>
+      </name>
+    </libraryDictionaryEntry>
   </entries>
 </libraryDictionary>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<project _id='0' dataVersion='2.5.0' defaultElement='70d57953-9bd9-488b-bfb6-5b063ab4a3b9' uuid='d2271ea3-71d3-4ca4-9432-d974a414914f' author='7e840175-f9c4-4886-a221-ef91e3493e27' imports='6707f981-110d-4629-a0bf-c35a4688025c'>
+  <folder>
+    <libraryFolder _id='1'>
+      <name>
+        <translation lang='en' text='testes'/>
+      </name>
+      <items>
+        <containerLibraryElement _id='2' uuid='70d57953-9bd9-488b-bfb6-5b063ab4a3b9' type='digital'>
+          <name>
+            <translation lang='en' text='New Circuit'/>
+          </name>
+        </containerLibraryElement>
+      </items>
+    </libraryFolder>
+  </folder>
+  <preferences>
+    <libraryPrefs _id='3'>
+      <content>
+        <antares.model.gate.defaultPropagationDelay>
+          <string content='20'/>
+        </antares.model.gate.defaultPropagationDelay>
+        <antares.model.undefinedInputBehaviour>
+          <string content='readAs0'/>
+        </antares.model.undefinedInputBehaviour>
+        <graph.model.allowedInconsistentNetDuration>
+          <string content='20'/>
+        </graph.model.allowedInconsistentNetDuration>
+        <io.antarescircuit.antares.model.input.Switch.defaultPropDelay>
+          <string content='1000'/>
+        </io.antarescircuit.antares.model.input.Switch.defaultPropDelay>
+      </content>
+    </libraryPrefs>
+  </preferences>
+</project>
